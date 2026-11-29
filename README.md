@@ -1,5 +1,13 @@
 # 💫 About Me:
-Arnav Gupta<br><br>AI Engineer | Python Backend Developer | Cybersecurity Enthusiast<br><br>Building intelligent systems, scalable backend applications, and security-focused solutions.<br><br>I'm a developer interested in the intersection of Artificial Intelligence, Backend Engineering, and Cybersecurity. I enjoy turning ideas into practical applications, experimenting with emerging technologies, and building systems that solve real-world problems.<br><br>My work primarily revolves around Python-based development, LLM-powered applications, AI agent architectures, backend engineering, and application security.<br><br>About Me<br><br>AI Engineering: Building LLM-powered applications, RAG pipelines, and multi-agent systems.<br><br>Backend Development: Developing APIs, asynchronous services, and scalable backend architectures using Python and FastAPI.<br><br>Cybersecurity: Exploring application security, vulnerability assessment, threat detection, and security automation.<br><br>Community Building: Founder & Community Lead at Cyber Intelligence Community Lucknow (CIC).<br><br>Currently Exploring: AI agents, autonomous workflows, AI security, and intelligent automation.<br><br>I believe in learning by building, experimenting with new technologies, and creating solutions that combine engineering with practical impact.
+Hey, I'm **Arnav Gupta**,
+
+I work across **Artificial Intelligence, Backend Development, and Cybersecurity**, with a focus on building intelligent applications, developing reliable backend systems, and exploring security-driven solutions.
+
+I enjoy working with Python, FastAPI, LLMs, AI agents, and modern development tools, turning ideas into functional products.
+
+Beyond development, I lead the **Cyber Intelligence Community Lucknow (CIC)**, bringing together people interested in technology and cybersecurity.
+
+Always curious, always building, always learning.
 
 
 ## 🌐 Socials:
